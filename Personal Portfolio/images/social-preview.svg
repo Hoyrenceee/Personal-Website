@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f5f5"/>
+  <rect x="28" y="28" width="1144" height="574" rx="18" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+  <rect x="28" y="28" width="16" height="574" rx="8" fill="#111111"/>
+  <text x="100" y="150" fill="#111111" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">IT STUDENT · ASPIRING FRONT-END DEVELOPER</text>
+  <text x="100" y="265" fill="#171717" font-family="Arial,sans-serif" font-size="67" font-weight="700">Gener Lawrence</text>
+  <text x="100" y="347" fill="#111111" font-family="Arial,sans-serif" font-size="67" font-weight="700">Castaños</text>
+  <text x="100" y="415" fill="#666666" font-family="Arial,sans-serif" font-size="27">Seeking an IT OJT placement</text>
+  <rect x="100" y="475" width="220" height="58" rx="7" fill="#111111"/>
+  <text x="210" y="512" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">Portfolio</text>
+  <circle cx="960" cy="300" r="135" fill="#dddddd"/>
+  <circle cx="960" cy="245" r="53" fill="#111111"/>
+  <path d="M851 356c12-72 52-108 109-108s97 36 109 108" fill="#111111"/>
+</svg>

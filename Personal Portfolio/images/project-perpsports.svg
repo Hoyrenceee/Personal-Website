@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#eeeeee"/>
+  <rect x="34" y="34" width="732" height="432" rx="14" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+  <path d="M34 48a14 14 0 0 1 14-14h704a14 14 0 0 1 14 14v42H34z" fill="#f5f5f5"/>
+  <circle cx="61" cy="58" r="6" fill="#cccccc"/>
+  <circle cx="82" cy="58" r="6" fill="#999999"/>
+  <circle cx="103" cy="58" r="6" fill="#666666"/>
+  <rect x="238" y="48" width="330" height="20" rx="10" fill="#fff" stroke="#d9d9d9"/>
+  <text x="400" y="62" fill="#666666" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">sports dashboard preview</text>
+  <rect x="35" y="90" width="150" height="376" fill="#171717"/>
+  <text x="58" y="128" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">PerpSports</text>
+  <rect x="55" y="158" width="112" height="31" rx="4" fill="#111111"/>
+  <text x="71" y="178" fill="#fff" font-family="Arial,sans-serif" font-size="12">Dashboard</text>
+  <text x="71" y="222" fill="#dddddd" font-family="Arial,sans-serif" font-size="12">Schedules</text>
+  <text x="71" y="260" fill="#dddddd" font-family="Arial,sans-serif" font-size="12">Live matches</text>
+  <text x="71" y="298" fill="#dddddd" font-family="Arial,sans-serif" font-size="12">Leaderboards</text>
+  <text x="215" y="130" fill="#171717" font-family="Arial,sans-serif" font-size="21" font-weight="700">Sports overview</text>
+  <text x="215" y="154" fill="#666666" font-family="Arial,sans-serif" font-size="12">Schedules, match updates, and standings</text>
+  <rect x="215" y="178" width="160" height="83" rx="7" fill="#f5f5f5" stroke="#d9d9d9"/>
+  <rect x="392" y="178" width="160" height="83" rx="7" fill="#f5f5f5" stroke="#d9d9d9"/>
+  <rect x="569" y="178" width="160" height="83" rx="7" fill="#f5f5f5" stroke="#d9d9d9"/>
+  <text x="233" y="205" fill="#666666" font-family="Arial,sans-serif" font-size="11">UPCOMING GAMES</text>
+  <text x="233" y="241" fill="#111111" font-family="Arial,sans-serif" font-size="27" font-weight="700">08</text>
+  <text x="410" y="205" fill="#666666" font-family="Arial,sans-serif" font-size="11">LIVE MATCHES</text>
+  <text x="410" y="241" fill="#111111" font-family="Arial,sans-serif" font-size="27" font-weight="700">02</text>
+  <text x="587" y="205" fill="#666666" font-family="Arial,sans-serif" font-size="11">SPORTS</text>
+  <text x="587" y="241" fill="#111111" font-family="Arial,sans-serif" font-size="27" font-weight="700">06</text>
+  <rect x="215" y="280" width="514" height="153" rx="7" fill="#fff" stroke="#d9d9d9"/>
+  <text x="235" y="307" fill="#171717" font-family="Arial,sans-serif" font-size="14" font-weight="700">Recent matches</text>
+  <path d="M235 320h474M235 357h474M235 395h474" stroke="#d9d9d9"/>
+  <text x="235" y="344" fill="#666666" font-family="Arial,sans-serif" font-size="12">Basketball</text>
+  <text x="442" y="344" fill="#171717" font-family="Arial,sans-serif" font-size="12">Molino Eagles</text>
+  <text x="638" y="344" fill="#111111" font-family="Arial,sans-serif" font-size="12" font-weight="700">Final</text>
+  <text x="235" y="382" fill="#666666" font-family="Arial,sans-serif" font-size="12">Volleyball</text>
+  <text x="442" y="382" fill="#171717" font-family="Arial,sans-serif" font-size="12">DALTA Spikers</text>
+  <text x="638" y="382" fill="#111111" font-family="Arial,sans-serif" font-size="12" font-weight="700">Live</text>
+  <text x="235" y="420" fill="#666666" font-family="Arial,sans-serif" font-size="12">Football</text>
+  <text x="442" y="420" fill="#171717" font-family="Arial,sans-serif" font-size="12">Campus United</text>
+  <text x="638" y="420" fill="#111111" font-family="Arial,sans-serif" font-size="12" font-weight="700">Upcoming</text>
+</svg>
